@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Secure Profile Lock",
+  "version": "1.0.0",
+  "description": "Enterprise-grade browser profile locking for enhanced security",
+  "permissions": [
+    "storage",
+    "tabs",
+    "webNavigation",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "lock.html",
+    "default_title": "Secure Profile Lock"
+  },
+  "commands": {
+    "lock-profile": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L",
+        "mac": "MacCtrl+Shift+L"
+      },
+      "description": "Lock your profile"
+    }
+  }
+}
